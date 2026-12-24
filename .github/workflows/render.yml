@@ -1,0 +1,16 @@
+name: Render video
+on: workflow_dispatch
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx remotion render MashaZombie out/masha.mp4 --codec=h264
+      - uses: actions/upload-artifact@v4
+        with:
+          name: masha-mp4
+          path: out/masha.mp4

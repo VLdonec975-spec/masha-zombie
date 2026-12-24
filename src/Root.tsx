@@ -10,7 +10,7 @@ export const RemotionRoot = () => (
     width={1080}
     height={1920}
     defaultProps={{
-      audioSrc: "/voiceover.mp3.mp3",
+      audioSrc: "voiceover.mp3.mp3",
       scenes: [
         { text: "Ранним утром город замер",                              start: 0,   end: 90,  emoji: "🌅" },
         { text: "Маша смотрит в окно — по улице шаркают зомби",          start: 90,  end: 210, emoji: "🧟" },

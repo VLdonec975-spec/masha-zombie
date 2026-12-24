@@ -17,7 +17,7 @@ export const MashaVideo: React.FC<{ audioSrc: string; scenes: Scene[] }> = ({
 }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#05070d" }}>
-      <Audio src={audioSrc} />
+      <Audio src={staticFile(audioSrc)} />
 
       <AbsoluteFill
         style={{
